@@ -5,7 +5,7 @@ As the first try, the PhUSE dataset has been chosen. It is a CDISC-compliant syn
 
 For more information about the Clinical trials conventions, please visit our [wiki](https://github.com/OHDSI/ClinicalTrialsWGETL/wiki) or download [pdf](docs/omop_clinical_trials_data_conventions_v1.0_July_2020.pdf) version.
 
-## Clinical Trials Working Group
+## Clinical Trials Working Group (CTWG)
 
 About the group - see [here](https://www.ohdsi.org/web/wiki/doku.php?id=projects:workgroups:clinicalstudy).
 
